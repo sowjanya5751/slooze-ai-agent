@@ -1,0 +1,8 @@
+openai
+faiss-cpu
+sentence-transformers
+pypdf
+requests
+beautifulsoup4
+python-dotenv
+tqdm
